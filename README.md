@@ -31,3 +31,5 @@ Alejandra Romero is a junior frontend developer with skills in HTML, CSS, JavaSc
 
 - LinkedIn: https://www.linkedin.com/in/laura-alejandra-romero-ram%C3%ADrez-30736539a/?skipRedirect=true
 - GitHub: https://github.com/Alejks-dev
+
+Project url: https://roadmap.sh/projects/single-page-cv
